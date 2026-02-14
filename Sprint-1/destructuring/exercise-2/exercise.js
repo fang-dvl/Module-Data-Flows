@@ -70,3 +70,20 @@ let hogwarts = [
     occupation: "Teacher",
   },
 ];
+let personGryffindor=[];
+for (let person of hogwarts) {
+  let {firstName,lastName,house,pet,occupation}=person;
+  if (house==='Gryffindor') {
+     personGryffindor.push(`${firstName} ${lastName}`)
+  }
+}
+console.log(personGryffindor)
+
+let teacherWithPet=[];
+for (let person of hogwarts) {
+  let {firstName,lastName,house,pet,occupation}=person;
+  if (occupation==="Teacher" && pet!==null) {
+    teacherWithPet.push(`${firstName} ${lastName}`);
+  }
+}
+console.log(teacherWithPet);
