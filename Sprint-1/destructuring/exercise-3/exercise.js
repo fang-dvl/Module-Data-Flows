@@ -6,3 +6,12 @@ let order = [
   { itemName: "Hot Coffee", quantity: 2, unitPricePence: 100 },
   { itemName: "Hash Brown", quantity: 4, unitPricePence: 40 },
 ];
+let totalPrice=0;
+console.log('QTY ITEM Total');
+for (const item of order) {
+  const {itemName,quantity,unitPricePence}=item;
+  const price=unitPricePence*quantity/100;
+  console.log(`${quantity} ${itemName} ${price}`);
+  totalPrice+=price;
+}
+console.log(`Total:${totalPrice.toFixed(2)}`)
